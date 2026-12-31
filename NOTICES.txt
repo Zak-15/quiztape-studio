@@ -1,0 +1,38 @@
+QuizTape Studio for Windows
+
+The following components retain their own licences. Licence paths below
+are relative to the installation directory unless otherwise indicated.
+
+Electron and Chromium
+Electron is distributed under the MIT licence. See LICENSE.electron.txt
+and LICENSES.chromium.html for Electron, Chromium and component notices.
+https://github.com/electron/electron
+
+FFmpeg and FFprobe
+This software uses libraries from the FFmpeg project under the LGPLv3.
+The unmodified command line programs and replaceable DLLs are separate
+files under resources/runtime/media. See LICENSE.txt and COPYING.GPLv3
+there. The LGPL permits replacement and debugging of library modifications.
+FFmpeg developers, FFmpeg 8.1.4-54-gc9f829d653, win64-lgpl-shared-8.1.
+FFmpeg source: https://github.com/FFmpeg/FFmpeg/tree/c9f829d653
+Build scripts and dependency recipes:
+https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/autobuild-2026-12-30-12-43
+Binary distribution:
+https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-30-12-43
+FFmpeg source and build recipes are also available with this installer:
+https://github.com/Zak-15/quiztape-studio/releases/tag/v0.1.2
+
+Python and processing libraries
+CPython 3.14.11 is distributed with its Python Software Foundation licence
+in resources/runtime/python/LICENSE.txt. Under that directory, packages/
+contains the original wheel licences, including NumPy and OpenBLAS,
+FlatBuffers, packaging, mpmath, protobuf and SymPy (see *.dist-info).
+Microsoft ONNX Runtime DirectML 1.24.4 includes onnxruntime/LICENSE and
+onnxruntime/ThirdPartyNotices.txt. Microsoft DirectML and Microsoft Visual
+C++ Redistributable runtime components are copyright Microsoft Corporation.
+
+Vocal separation
+UVR MDX-Net Inst HQ 3 by the Ultimate Vocal Remover team (Anjok07 and
+aufr33), based on MDX-Net by KUIELab. No model weights are included.
+Only use a model and recordings you have permission to use.
+https://github.com/Anjok07/ultimatevocalremovergui
