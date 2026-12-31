@@ -4,6 +4,10 @@
 
 Make a music quiz on your PC and send one `.quiztape` file to friends. Only the creator needs Studio. This repository holds downloads and notices.
 
+**[Make your first music quiz with screenshots](https://quiztape.animequiz-web.workers.dev/?guide=studio)**
+
+Follow a five-song example from adding recordings to picking clips and exporting. [Try the answer examples](https://quiztape.animequiz-web.workers.dev/?guide=studio#answers) to see how song, artist, anime, film, TV, game and custom guesses work.
+
 ## Windows pilot
 
 The installer is unsigned. Windows may warn about the publisher or block installation. Keep Windows protections enabled. Use the installer from this repository and compare its SHA-256 with the release notes if needed.
