@@ -13,10 +13,18 @@ The installer is unsigned. Windows may warn about the publisher or block install
 3. Listen to the clips, adjust the answers and approve each question. Choose **Export .quiztape** and share the file with your host.
 4. The host opens [QuizTape Beta](https://quiztape-beta.animequiz-web.workers.dev/) and selects **Load custom quiz**. The file contains playable clips and answers, so share it only with people you trust.
 
+## Optional submissions
+
+If Zak has invited you, choose **Submit for review** in Studio 0.1.3 or later. Paste your code and check the sharing notice. Only submit material you have permission to share publicly. Codes work once and expire in seven days. Keep your receipt. An interrupted upload can resume with the same code and unchanged quiz for up to one hour.
+
+Submitting sends your finished quiz, including approved MP3 clips, answers, title and timer, to a private Cloudflare inbox. The owner can review it, decline it or publish it to the public beta. Pending submissions expire after 14 days. Declined and published submissions are removed from the inbox. Published quizzes and owner backups are retained. Cloudflare may keep [recovery history](https://developers.cloudflare.com/durable-objects/api/sqlite-storage-api/) for up to 30 days.
+
+To share only with friends, use **Export .quiztape** instead. No invitation or upload is required.
+
 ## Updates and privacy
 
 Studio checks GitHub for a newer release on launch. Choose **Updates** to check again or read the notes. Downloads open in your browser. Save your work and close Studio before running a new installer for the same Windows user. Back up `%APPDATA%\QuizTape Studio\Library` to keep a separate copy of your projects and cached model.
 
-Your recordings stay on your PC. You can edit original audio offline. Installing Studio requires no GPT account, Python installation or separate media tools.
+Your original recordings and editable projects stay on your PC. You can edit original audio offline. Installing Studio requires no GPT account, Python installation or separate media tools.
 
 See [third-party notices](NOTICES.txt). Each release includes the FFmpeg source archive and the build recipes for the bundled media tools.
