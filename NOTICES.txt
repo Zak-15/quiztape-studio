@@ -20,7 +20,7 @@ https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/autobuild-2026-12-30-12-43
 Binary distribution:
 https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-30-12-43
 FFmpeg source and build recipes are also available with this installer:
-https://github.com/Zak-15/quiztape-studio/releases/tag/v0.1.4
+https://github.com/Zak-15/quiztape-studio/releases/tag/v0.1.5
 
 Python and processing libraries
 CPython 3.14.11 is distributed with its Python Software Foundation licence
