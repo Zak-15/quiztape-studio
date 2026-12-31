@@ -13,6 +13,14 @@ The installer is unsigned. Windows may warn about the publisher or block install
 3. Listen to the clips, adjust the answers and approve each question. Choose **Export .quiztape** and share the file with your host.
 4. The host opens [QuizTape](https://quiztape.animequiz-web.workers.dev/) and selects **Load custom quiz**. The file contains playable clips and answers, so share it only with people you trust.
 
+## Optional AI assistance
+
+In Studio 0.1.5 or later, choose **Get AI Assistance** near the project picker. Install and sign in to a compatible local Windows client such as Codex or Claude Code. Choose the client, follow the setup shown for your PC, start a fresh chat and paste the copied prompt. Studio includes the MCP server, runtime and guides.
+
+Ask for a walkthrough without sharing a project. For editing help, compare the number shown by your assistant with Studio and share only the open project. Your AI provider may receive quiz text and charge for use. Keep secrets out of quiz fields. Studio’s tools keep audio, private notes and invite codes out of the conversation. Any separate permissions you give the client are outside Studio’s control.
+
+Review suggestions and listen before approving clips. Applying selected changes returns edited recordings to draft. You decide when and where to save an export. **Disconnect**, switch projects or quit Studio to stop sharing. Closing the popup keeps the connection open.
+
 ## Optional submissions
 
 If Zak has invited you, choose **Submit for review** in Studio 0.1.4 or later. Paste your code and check the sharing notice. Only submit material you have permission to share publicly. Codes work once and expire in seven days. Keep your receipt. An interrupted upload can resume with the same code and unchanged quiz for up to one hour.
