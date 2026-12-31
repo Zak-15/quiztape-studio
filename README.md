@@ -1,6 +1,6 @@
 # QuizTape Studio
 
-[Download QuizTape Studio for Windows x64](https://github.com/Zak-15/quiztape-studio/releases/latest/download/QuizTape-Studio-Setup.exe) · [Release notes and checksum](https://github.com/Zak-15/quiztape-studio/releases/latest) · [Play a quiz](https://quiztape-beta.animequiz-web.workers.dev/)
+[Download QuizTape Studio for Windows x64](https://github.com/Zak-15/quiztape-studio/releases/latest/download/QuizTape-Studio-Setup.exe) · [Release notes and checksum](https://github.com/Zak-15/quiztape-studio/releases/latest) · [Play a quiz](https://quiztape.animequiz-web.workers.dev/)
 
 Make a music quiz on your PC and send one `.quiztape` file to friends. Only the creator needs Studio. This repository holds downloads and notices.
 
@@ -11,13 +11,13 @@ The installer is unsigned. Windows may warn about the publisher or block install
 1. Open QuizTape Studio and choose **New project**. Add recordings you have permission to use.
 2. Keep the original audio or choose **Remove lyrics**. Vocal removal is optional. It can leave traces of singing and needs an authorised UVR Inst HQ 3 model. Studio offers a verified 67 MB download from UVR or a local file.
 3. Listen to the clips, adjust the answers and approve each question. Choose **Export .quiztape** and share the file with your host.
-4. The host opens [QuizTape Beta](https://quiztape-beta.animequiz-web.workers.dev/) and selects **Load custom quiz**. The file contains playable clips and answers, so share it only with people you trust.
+4. The host opens [QuizTape](https://quiztape.animequiz-web.workers.dev/) and selects **Load custom quiz**. The file contains playable clips and answers, so share it only with people you trust.
 
 ## Optional submissions
 
-If Zak has invited you, choose **Submit for review** in Studio 0.1.3 or later. Paste your code and check the sharing notice. Only submit material you have permission to share publicly. Codes work once and expire in seven days. Keep your receipt. An interrupted upload can resume with the same code and unchanged quiz for up to one hour.
+If Zak has invited you, choose **Submit for review** in Studio 0.1.4 or later. Paste your code and check the sharing notice. Only submit material you have permission to share publicly. Codes work once and expire in seven days. Keep your receipt. An interrupted upload can resume with the same code and unchanged quiz for up to one hour.
 
-Submitting sends your finished quiz, including approved MP3 clips, answers, title and timer, to a private Cloudflare inbox. The owner can review it, decline it or publish it to the public beta. Pending submissions expire after 14 days. Declined and published submissions are removed from the inbox. Published quizzes and owner backups are retained. Cloudflare may keep [recovery history](https://developers.cloudflare.com/durable-objects/api/sqlite-storage-api/) for up to 30 days.
+Submitting sends your finished quiz, including approved MP3 clips, answers, title and timer, to a private Cloudflare inbox. The owner can review it, decline it or publish it to the main QuizTape site. Pending submissions expire after 14 days. Declined and published submissions are removed from the inbox. Published quizzes and owner backups are retained. Cloudflare may keep [recovery history](https://developers.cloudflare.com/durable-objects/api/sqlite-storage-api/) for up to 30 days.
 
 To share only with friends, use **Export .quiztape** instead. No invitation or upload is required.
 
